@@ -1,0 +1,61 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete a Form</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <h1>Please complete our survey</h1>
+
+    <form action="confirmation.html" method="post">
+        <fieldset>
+            <legend>Contact information</legend>
+
+            <label for="email">Email address:</label>
+            <input type="email" name="email" id="email" accesskey="e" autofocus required>
+
+            <label for="first_name">First name:</label>
+            <input type="text" name="first_name" id="first_name" accesskey="f" required>
+
+            <label for="last_name">Last name:</label>
+            <input type="text" name="last_name" id="last_name" accesskey="l" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Geographic information</legend>
+
+            <label for="state">State:</label>
+            <input type="text" name="state" id="state" accesskey="s"
+                   placeholder="Two characters"
+                   pattern="[A-Za-z]{2}" maxlength="2" required>
+
+            <label for="zip">Zip code:</label>
+            <input type="text" name="zip" id="zip" accesskey="z"
+                   placeholder="Five digits"
+                   pattern="[0-9]{5}" maxlength="5" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Source</legend>
+
+            <label for="source">How did you hear about us?</label>
+            <select name="source" id="source">
+                <option>Web Search</option>
+                <option>Friend</option>
+                <option>Social media</option>
+                <option>Advertisement</option>
+                <option>Other</option>
+            </select>
+
+            <label for="comments">Additional comments:</label>
+            <textarea name="comments" id="comments" rows="5" placeholder="Add any additional comments here."></textarea>
+        </fieldset>
+
+        <input type="submit" value="Submit" class="button submit">
+        <input type="reset" value="Reset" class="button reset">
+    </form>
+</body>
+</html>
